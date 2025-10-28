@@ -1,0 +1,70 @@
+    body {
+      font-family: 'Arial', sans-serif;
+      background: #f3f7ff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .bmi-box {
+      background: white;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      text-align: center;
+    }
+
+    input {
+      margin: 10px;
+      padding: 10px;
+      width: 150px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: 1px solid #aaa;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    #category {
+      font-size: 16px;
+      margin-top: 10px;
+    }
+
+    #weight{
+        font-size: 100%;
+        background-color: aqua;
+        font-optical-sizing: auto;
+        background-size: auto;
+        height:50px;
+
+    }
+
+    #height{
+        font-size: 100%;
+        background-color: greenyellow;
+        font-optical-sizing: auto;
+        background-size: auto;
+        height: 50px;
+    }
+   
